@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    
+    <title>assignment2<</title>
+    
+  </head>
+  <body>
+    
+    <form action=""methode ="get" enctype="multipart/form-data">
+      
+      <label for="Fullname">Fullname</label>
+      <input type="text" name="Fullname" id="Fullname" placeholder="enter your full name" minlength="5" maxlength="255" required> 
+      
+      <br>
+      <label for="age">age</label>
+      <input type="number" name="age" id="age" step="0.1" min="0" max="100" required>
+      
+      <br>
+      <label for="date">date</label>
+      <input type="date" name="date" id="date" required>
+      
+      <br>
+      <label for="time">time</label>
+      <input type="time" name="time" id="time">
+ 
+      <br>
+      <label for="url">url</label>
+      <input type="url" name="url" id="url" value="https://nour.com" readonly>
+      
+      <br>
+      <label for="email">email</label>
+      <input type="email" name="email" id="email" required>
+        
+        
+   <input type="file" name="file" id="file" accept=".pdf" />
+     
+    
+      <br>
+      <label for="password">password</label>
+      <input type="password" name="password" id="password">
+    
+      <br>
+      <label for="phone">phone</label>
+      <input type="tel" name="phone" id="phone" placeholder="+970-×××-×××-×××" pattern="[0#\+-]{10,15}">
+      
+      <br>
+      <label for="range">range</label>
+      <input type="range" name="range" id="range">
+      
+      <br>
+      <label for="search">search</label>
+      <input type="search" name="search" id="search">
+         
+     <br>
+    <p>Gender</p>
+     <label for="gender">male</label>
+     <input type="radio" name="gender" id="gender" value="male" checked>
+     <label for="gender">female</label>
+     <input type="radio" name="gender" id="gender" value="female">
+     
+  <br>
+    <p>work</p>
+     <label for="work">works</label>
+     <input type="checkbox" name="work[]" id="work" value="works">
+     <label for="work">not working</label>
+     <input type="checkbox" name="work[]" id="work" value="not working">
+     <label for="work">other</label>
+     <input type="checkbox" name="work[]" id="work" value="other">
+     
+    <br>
+    <label for="lang">lang</label>
+      <select name="lang" id="lang">
+       <option value=""></option> 
+         <option value="Arabic">Arabic</option>
+             <option value="English"selected>English</option>
+         </select>
+        
+ <br>
+ <label for="course">course</label>
+  <select name="course" id="course" multiple>
+  <optgroup label="Computer Scince">
+    <option value="web-dev">web development</option>
+    <option value="databases">data base systems</option>
+     <option value="algorithms">Algorithms</option>
+           </optgroup>
+  <optgroup label="mathmatics">
+     <option value="calculus">Calculus</option>
+    <option value="statistics">Statistics</option>
+           </optgroup>
+           
+      </select>
+  <br>
+    <textarea name="descreption" id="descreption" cols="30" rows="10"></textarea> 
+        
+   
+      
+ 
+      
+      <br>
+      <input type="submit" value="submit">
+      <button type="submit">submit</button><!--نفس الطريقة-->
+         <button type="reset">reset</button>
+         
+    </form>
+  </body>
+</html>
